@@ -3,6 +3,7 @@
 @theme {
   --color-graphite: #252629;
   --color-graphite-dark: #252629;
+  --color-graphite-lt: #414245;
   --color-navy: #252629;
   --color-navy-dark: #252629;
   --color-primary: #ffd301;
@@ -18,6 +19,7 @@
   --color-sky: #5b9bd0;
   --color-coral: #e4694f;
   --color-burgundy-on-dark: #e8a995;
+  --color-border: rgba(255, 255, 255, .2);
   --font-sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-serif: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   --radius-card: 10px;

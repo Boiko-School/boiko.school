@@ -1,7 +1,7 @@
-import { Section } from '../../ui/Section';
-import { Button } from '../../ui/Button';
-import { Card } from '../../ui/Card';
-import { CHILD_AGES, PHONE_PLACEHOLDER, QUIZ_FORMATS, QUIZ_GOALS } from '../site-data';
+import { Section } from '@/components/ui/Section';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { CHILD_AGES, PHONE_PLACEHOLDER, QUIZ_FORMATS, QUIZ_GOALS } from '@/components/home/site-data';
 
 export default function Quiz() {
   return (
@@ -48,7 +48,6 @@ export default function Quiz() {
             <div className="field mb-3"><label className="l mb-1.5 block text-sm font-bold" htmlFor="qn">Ім'я</label><input id="qn" name="name" type="text" autoComplete="given-name"  className="min-h-[50px] w-full rounded-[10px] border-[1.5px] border-line bg-white px-3.5 text-base font-semibold text-ink focus:border-graphite focus:outline-none focus:shadow-[0_0_0_3px_rgba(37,38,41,.14)]" /></div>
             <div className="field mb-3"><label className="l mb-1.5 block text-sm font-bold" htmlFor="qp">Телефон</label><input id="qp" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder={PHONE_PLACEHOLDER} className="mask min-h-[50px] w-full rounded-[10px] border-[1.5px] border-line bg-white px-3.5 text-base font-semibold text-ink focus:border-graphite focus:outline-none focus:shadow-[0_0_0_3px_rgba(37,38,41,.14)]" /></div>
             <input type="hidden" name="direction" id="qdir" />
-            <input className="hp absolute -left-[9999px] opacity-0" type="text" name="website" tabIndex="-1" autoComplete="off" aria-hidden="true" />
             <label className="consent mb-4 mt-1.5 flex items-start gap-2.5 text-[13px] text-muted"><input type="checkbox" name="consent" className="mt-[3px] h-[18px] w-[18px] shrink-0 accent-graphite"/><span>Погоджуюсь на обробку персональних даних згідно з <a href="#privacy">політикою конфіденційності</a></span></label>
             <Button type="submit" size="large" className="w-full">Отримати рекомендацію</Button>
             <div className="msg mt-2 min-h-[18px] text-[13px] font-bold text-burgundy" role="alert"></div>

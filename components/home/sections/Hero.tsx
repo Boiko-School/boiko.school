@@ -1,6 +1,6 @@
-import { Section } from '../../ui/Section';
-import { Button } from '../../ui/Button';
-import { HERO_BACKGROUND_IMAGE } from '../site-data';
+import { Section } from '@/components/ui/Section';
+import { Button } from '@/components/ui/Button';
+import { HERO_BACKGROUND_IMAGE } from '@/components/home/site-data';
 import { getTranslations } from 'next-intl/server';
 
 export default async function Hero() {

@@ -7,7 +7,7 @@ type CardProps = HTMLAttributes<HTMLDivElement> & {
 export function Card({ tone = 'paper', className = '', ...props }: CardProps) {
   return (
     <div
-      className={`rounded-[18px] border border-line p-6 text-ink shadow-card ${tone === 'cream' ? 'bg-cream' : 'bg-paper'} ${className}`.trim()}
+      className={`rounded-[18px] border border-border text-ink shadow-card bg-graphite-lt ${className}`.trim()}
       {...props}
     />
   );

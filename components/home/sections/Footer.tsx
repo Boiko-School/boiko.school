@@ -1,4 +1,4 @@
-import { CONTACT } from '../site-data';
+import { CONTACT } from '@/components/home/site-data';
 import { getTranslations } from 'next-intl/server';
 
 export default async function Footer() {

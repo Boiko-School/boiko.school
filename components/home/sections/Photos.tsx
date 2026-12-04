@@ -1,4 +1,4 @@
-import { Section } from '../../ui/Section';
+import { Section } from '@/components/ui/Section';
 import { getTranslations } from 'next-intl/server';
 
 export default async function Photos() {

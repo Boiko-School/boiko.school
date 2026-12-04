@@ -1,5 +1,5 @@
-import { Section } from '../../ui/Section';
-import { Button } from '../../ui/Button';
+import { Section } from '@/components/ui/Section';
+import { Button } from '@/components/ui/Button';
 import { getTranslations } from 'next-intl/server';
 
 export default async function Cambridge() {

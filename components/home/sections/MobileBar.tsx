@@ -1,6 +1,6 @@
-import { CONTACT } from '../site-data';
+import { CONTACT } from '@/components/home/site-data';
 import { getTranslations } from 'next-intl/server';
-import { Button } from '../../ui/Button';
+import { Button } from '@/components/ui/Button';
 
 export default async function MobileBar() {
   const t = await getTranslations('MobileBar');

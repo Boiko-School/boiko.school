@@ -15,7 +15,7 @@ import {
   Safety,
   Team,
   Trust,
-} from './sections';
+} from '@/components/home/sections';
 
 export default function HomePage() {
   return (
@@ -32,8 +32,8 @@ export default function HomePage() {
         <Reviews />
         <Team />
         <Interview />
-        <Faq />
-        <Contact />*/}
+        <Faq />*/}
+        <Contact />
       </main>
       <Footer />
       <MobileBar />

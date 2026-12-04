@@ -1,10 +1,13 @@
-import PrimaryNavigation from './PrimaryNavigation';
+import PrimaryNavigation from '@/components/home/sections/PrimaryNavigation';
 import { getTranslations } from 'next-intl/server';
-import { Button } from '../../ui/Button';
-import { CONTACT } from '../site-data';
+import { Button } from '@/components/ui/Button';
+import { CONTACT } from '@/components/home/site-data';
+import MobileMenu from '@/components/home/sections/MobileMenu';
 
 export default async function Header() {
   const t = await getTranslations('Header');
+  const labels = t.raw('links') as string[];
+  const links = ['#advantages', '#english', '#day', '#safety', '#apply'];
   return (
     <>
       <header className="top sticky top-0 z-50 text-white bg-graphite backdrop-blur-sm">
@@ -16,15 +19,16 @@ export default async function Header() {
             <nav aria-label={t('navLabel')} className="flex max-[1020px]:hidden">
               <PrimaryNavigation />
             </nav>
-          <Button href="#apply">{t('interview')}</Button>
+          <Button href="#apply" className="max-[1020px]:hidden">{t('interview')}</Button>
           <a
             href={CONTACT.phoneHref}
             data-track="click_phone"
-            className="hidden min-h-10 items-center rounded-full text-[16px] font-semibold text-yellow no-underline transition-colors hover:text-[color-mix(in_srgb,var(--yellow)_70%,var(--graphite))] sm:inline-flex"
+            className="hidden min-h-10 items-center rounded-full text-[16px] font-semibold text-yellow no-underline transition-colors hover:text-[color-mix(in_srgb,var(--yellow)_70%,var(--graphite))] min-[1021px]:inline-flex"
             aria-label={`Зателефонувати: ${CONTACT.phoneLabel}`}
           >
             {CONTACT.phoneLabel}
           </a>
+          <MobileMenu links={links} labels={labels} menuLabel={t('navLabel')} actionLabel={t('interview')} />
         </div>
       </header>
     </>

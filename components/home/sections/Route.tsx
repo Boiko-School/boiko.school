@@ -10,16 +10,16 @@ export default function Route() {
     </div>
 
     <div className="route relative mt-[60px]" id="routeBox">
-      <div className="route-line absolute left-0 right-0 top-[34px] h-2 rounded-lg bg-navy max-[860px]:bottom-0 max-[860px]:left-[15px] max-[860px]:right-auto max-[860px]:top-0 max-[860px]:h-auto max-[860px]:w-2 after:content-[''] after:absolute after:inset-[3px_0] after:bg-[repeating-linear-gradient(90deg,#ffc20e_0_22px,transparent_22px_40px)] max-[860px]:after:inset-y-0 max-[860px]:after:left-[3px] max-[860px]:after:right-[3px] max-[860px]:after:bg-[repeating-linear-gradient(180deg,#ffc20e_0_22px,transparent_22px_40px)]" aria-hidden="true"></div>
+      <div className="route-line absolute left-0 right-0 top-[34px] h-2 rounded-lg bg-navy max-[860px]:bottom-0 max-[860px]:left-[15px] max-[860px]:right-auto max-[860px]:top-0 max-[860px]:h-auto max-[860px]:w-2 after:content-[''] after:absolute after:inset-[3px_0] after:bg-[repeating-linear-gradient(90deg,#FFD301_0_22px,transparent_22px_40px)] max-[860px]:after:inset-y-0 max-[860px]:after:left-[3px] max-[860px]:after:right-[3px] max-[860px]:after:bg-[repeating-linear-gradient(180deg,#FFD301_0_22px,transparent_22px_40px)]" aria-hidden="true"></div>
       <svg className="bus absolute top-[-11px] z-[3] w-[92px] drop-shadow-[0_6px_6px_rgba(21,42,71,.22)] [left:calc(var(--p)_*_(100%_-_92px))] [transition:left_.08s_linear] max-[860px]:left-[-12px] max-[860px]:top-auto max-[860px]:w-[62px] max-[860px]:rotate-90 max-[860px]:[top:calc(var(--p)_*_(100%_-_62px))] max-[860px]:[transition:top_.08s_linear] max-[860px]:[transform-origin:center]" viewBox="0 0 92 56" aria-hidden="true">
-        <rect x="2" y="6" width="84" height="38" rx="9" fill="#FFC20E" />
-        <rect x="2" y="30" width="84" height="5" fill="#1F3A5F" opacity=".85" />
+        <rect x="2" y="6" width="84" height="38" rx="9" fill="#FFD301" />
+        <rect x="2" y="30" width="84" height="5" fill="#252629" opacity=".85" />
         <rect x="9" y="12" width="14" height="12" rx="3" fill="#fffdf8" />
         <rect x="27" y="12" width="14" height="12" rx="3" fill="#fffdf8" />
         <rect x="45" y="12" width="14" height="12" rx="3" fill="#fffdf8" />
         <path d="M64 12h13a5 5 0 0 1 5 5v7H64z" fill="#fffdf8" />
-        <circle cx="23" cy="45" r="8" fill="#152a47" /><circle cx="23" cy="45" r="3" fill="#cfd6e0" />
-        <circle cx="68" cy="45" r="8" fill="#152a47" /><circle cx="68" cy="45" r="3" fill="#cfd6e0" />
+        <circle cx="23" cy="45" r="8" fill="#252629" /><circle cx="23" cy="45" r="3" fill="#cfd6e0" />
+        <circle cx="68" cy="45" r="8" fill="#252629" /><circle cx="68" cy="45" r="3" fill="#cfd6e0" />
         <rect x="84" y="34" width="4" height="5" rx="1" fill="#7A1F2B" />
       </svg>
 

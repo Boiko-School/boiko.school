@@ -15,7 +15,7 @@ import {
   Safety,
   Team,
   Trust,
-} from '../components/home/sections';
+} from './sections';
 
 export default function HomePage() {
   return (

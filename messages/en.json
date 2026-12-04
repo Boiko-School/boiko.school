@@ -1,0 +1,135 @@
+{
+  "Metadata": {
+    "title": "Boiko School — from kindergarten to graduation | Kharkiv",
+    "description": "Kindergarten, school, online learning, Cambridge International and music school in one place. Book a tour or a trial lesson."
+  },
+  "Language": {
+    "ukrainian": "Українська",
+    "russian": "Русский",
+    "english": "English"
+  },
+  "Faq": {
+    "eyebrow": "Parent questions",
+    "title": "Answers to frequently asked questions",
+    "items": [
+      ["How much does tuition cost?", "Tuition depends on the grade and format. Send us a request and the school team will share current terms."],
+      ["Which documents are needed to enroll?", "The document list depends on the grade. An administrator will provide the current list during a consultation."],
+      ["How does the school provide for safety?", "The school has a shelter, security, video surveillance and classroom cameras. Students attend in person in Kharkiv."],
+      ["Can a student transfer during the school year?", "The school team can confirm whether a transfer is possible and whether there is a place in the required grade."],
+      ["How are meals organized?", "Meals are served buffet-style. You can ask about the menu during a consultation."]
+    ]
+  },
+  "Safety": {
+    "eyebrow": "Safety and transparency",
+    "title": "Parents know what the school day looks like",
+    "items": [
+      ["Shelter", "The school has a shelter for students and staff."],
+      ["Security", "The school grounds are guarded."],
+      ["Video surveillance", "The school has a video surveillance system."],
+      ["Classroom cameras", "Parents can access classroom cameras."],
+      ["Electronic journal", "Schedules, assignments and learning results are available online."],
+      ["In-person learning", "Classes take place at the school in Kharkiv."]
+    ]
+  },
+  "Interview": {
+    "eyebrow": "Meet the school",
+    "title": "An interview in four steps",
+    "intro": "The goal is to understand the child’s needs and recommend a suitable grade and support.",
+    "items": [
+      ["Mathematics", "We see how the child approaches learning tasks."],
+      ["Logic", "We look at reasoning, attention and problem-solving."],
+      ["Languages", "We assess language skills and readiness to learn in English."],
+      ["Recommendations", "We discuss the results and suggest a path for further learning."]
+    ]
+  },
+  "FormatDay": {
+    "eyebrow": "A school day",
+    "title": "Learning, movement and time to rest",
+    "intro": "Lessons, walks, lunch and homework are organized throughout the school day.",
+    "items": [
+      ["Learning blocks", "Lessons are spaced with breaks throughout the day."],
+      ["Three outdoor breaks", "The schedule includes three times outside for fresh air."],
+      ["Lunch", "Children choose dishes from a buffet at lunchtime."],
+      ["Homework", "Students complete assignments after lessons, and a teacher checks them."]
+    ]
+  },
+  "Hero": {
+    "eyebrow": "Boiko School · Kharkiv",
+    "title": "Kharkiv’s largest private school",
+    "intro": "Cambridge International and education from grades 1 to 11. A strong academic foundation, daily English and an attentive teaching team.",
+    "apply": "Apply for an interview",
+    "grade": "Grades 1–11",
+    "cambridge": "Cambridge International",
+    "english": "English every day"
+  },
+  "Advantages": {
+    "eyebrow": "Why Boiko School",
+    "title": "Why parents choose Boiko School",
+    "intro": "Six important reasons families choose our school.",
+    "items": [
+      ["Cambridge and daily English", "English is part of everyday learning, while Cambridge International adds an international academic program."],
+      ["Grades 1 through 11", "A continuous learning path in a familiar environment, from primary school through graduation."],
+      ["A strong academic foundation", "In-depth subject study, classroom experiments and hands-on practice beyond textbooks."],
+      ["Attention to every child", "A homeroom teacher and tutor help each child settle in and progress at their own pace."],
+      ["A range of clubs", "Sports, creative activities, technology and other extracurricular options complement learning."],
+      ["187 teachers on the team", "A large team of educators and specialists supports students at every stage of learning."]
+    ]
+  },
+  "Cambridge": {
+    "eyebrow": "Cambridge International",
+    "title": "English, mathematics and science taught in one language",
+    "intro": "The Cambridge International program goes beyond English: children study mathematics and science in English. It provides a steady academic foundation for university applications in Ukraine and abroad.",
+    "detail": "The program builds subject knowledge and academic English—skills that matter when applying to universities in Ukraine and abroad.",
+    "apply": "Discuss enrollment",
+    "items": [
+      ["English language", "Daily classes, clear levels and visible progress. Students take a placement test before starting."],
+      ["Mathematics in English", "In-depth study for up to 10 hours a week, including lessons in English."],
+      ["Science in English", "Chemistry, physics and biology with classroom experiments."]
+    ]
+  },
+  "Team": {
+    "eyebrow": "Our school team",
+    "title": "187 teachers, one team by every child’s side",
+    "intro": "Teachers support students at every stage of learning, from first grade through graduation.",
+    "founderLabel": "School founder",
+    "founderTitle": "A message from the founder",
+    "founderText": "A personal message from the founder about the school’s values and educational approach will appear here."
+  },
+  "Header": {
+    "school": "Boiko School", "city": "Kharkiv", "navLabel": "Main navigation", "interview": "Interview",
+    "links": ["Benefits", "Cambridge", "A school day", "Safety", "Gallery", "Reviews", "Contacts"]
+  },
+  "Photos": { "ariaLabel": "School gallery", "items": ["Classrooms", "Laboratories", "Dining hall", "School yard"] },
+  "Trust": {
+    "eyebrow": "School in numbers", "title": "Facts you can verify",
+    "items": ["years of school operation", "graduates in 67 countries", "passed ZNO and TOEFL/IELTS", "teachers"]
+  },
+  "MobileBar": { "call": "Call", "telegram": "Message on Telegram" },
+  "Footer": { "name": "Boiko School, Kharkiv", "placeholder": "[add company details and privacy policy link]" },
+  "Contact": {
+    "eyebrow": "Contacts", "title": "Take the first step toward an interview",
+    "address": "Address:", "addressPlaceholder": "[add address, Kharkiv]",
+    "hours": "Hours:", "hoursPlaceholder": "[add opening hours]",
+    "phone": "Phone:", "messengers": "Messengers:", "map": "[add map (Google Maps embed)]",
+    "formTitle": "Interview request",
+    "formIntro": "Leave your contact details and we’ll get in touch to explain the next steps.",
+    "direction": "Program", "name": "Name", "phoneLabel": "Phone",
+    "consent": "I agree to the processing of personal data under the",
+    "privacy": "privacy policy", "submit": "Submit"
+  },
+  "Reviews": {
+    "eyebrow": "Reviews", "title": "What parents say",
+    "intro": "We publish genuine reviews only, and only with the authors’ permission.",
+    "items": [
+      ["[add a written review: what changed for the child and what the family liked]", "[Name], parent of a grade [N] student", "School / Lyceum"],
+      ["[add a review of English or the Cambridge International program]", "[Name], parent of a grade [N] student", "English"],
+      ["[add a review of kindergarten or music school]", "[Name], parent", "Kindergarten"]
+    ],
+    "video": "[add a video review]", "seconds": "30–60 seconds, with parent consent",
+    "graduateVideo": "[add a graduate video review]", "graduateCaption": "about university applications and the international program",
+    "all": "All reviews", "rating": "[add Google Maps rating and review count]", "read": "Read on Google Maps →"
+  },
+  "DirectionOptions": {
+    "items": ["Kindergarten", "School / Lyceum", "Online school", "English", "Music school"]
+  }
+}

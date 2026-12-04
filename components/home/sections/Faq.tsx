@@ -1,10 +1,11 @@
+import { Section } from '../../ui/Section';
 import { getTranslations } from 'next-intl/server';
 
 export default async function Faq() {
   const t = await getTranslations('Faq');
   const questions = t.raw('items') as [string, string][];
   return (
-    <section id="faq">
+    <Section id="faq">
       <div className="wrap mx-auto w-[min(1140px,calc(100%-32px))]">
         <div className="sec-head mb-[34px] max-w-[760px]">
           <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-burgundy before:bg-gold before:h-0.5 before:w-[34px] before:content-['']">{t('eyebrow')}</span>
@@ -19,6 +20,6 @@ export default async function Faq() {
           ))}
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

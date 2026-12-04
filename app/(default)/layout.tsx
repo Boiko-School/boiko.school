@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 
 export const metadata: Metadata = {
-  title: 'Авторська школа Бойка — від садочка до випуску | Харків',
+  title: 'Авторська школа Бойко — від садочка до випуску | Харків',
   description:
     'Садок, школа, онлайн-школа, програма Cambridge International та музична школа в одному місці. Запишіться на екскурсію або пробне заняття.',
 };

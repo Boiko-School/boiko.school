@@ -1,12 +1,133 @@
-@import "./styles/tailwind.css";
-@import "./styles/base.css";
+@import "tailwindcss";
 
-[data-nova-theme],
-[data-nova-theme] *,
-[data-nova-theme] *::before,
-[data-nova-theme] *::after {
-  animation-duration: 0s !important;
-  animation-delay: 0s !important;
-  transition-duration: 0s !important;
-  transition-delay: 0s !important;
+@theme {
+  --color-graphite: #252629;
+  --color-graphite-dark: #252629;
+  --color-navy: #252629;
+  --color-navy-dark: #252629;
+  --color-primary: #ffd301;
+  --color-yellow: #ffd301;
+  --color-burgundy: #9d3f21;
+  --color-burgundy-dark: #793016;
+  --color-cream: #f3ebdc;
+  --color-paper: #ffffff;
+  --color-ink: #11141a;
+  --color-muted: #4b5563;
+  --color-line: rgb(17 20 26 / 14%);
+  --color-gold: #9d3f21;
+  --color-sky: #5b9bd0;
+  --color-coral: #e4694f;
+  --color-burgundy-on-dark: #e8a995;
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius-card: 10px;
+  --shadow-card: none;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--color-graphite);
+    color: var(--color-ink);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  section {
+    padding-block: clamp(44px, 5vw, 64px);
+  }
+
+  img,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  h1,
+  h2,
+  h3 {
+    margin: 0 0 0.55em;
+    color: var(--color-white);
+    letter-spacing: -0.025em;
+    line-height: 1.12;
+  }
+
+  h1 {
+    font-size: clamp(34px, 5vw, 56px);
+    font-weight: 600;
+  }
+
+  h2 {
+    font-size: clamp(27px, 3.3vw, 38px);
+    font-weight: 600;
+  }
+
+  h3 {
+    font-size: 21px;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0 0 1em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Cobalt Merit theme */
+:root {
+  --page-padding: 2.5rem;
+  --button-radius: 8px;
+  --graphite: #252629;
+  --navy: #252629;
+  --navy-d: #252629;
+  --burg: #9d3f21;
+  --burg-d: #793016;
+  --burg-on-dark: #e8a995;
+  --yellow: #FFD301;
+  --cream: #f3ebdc;
+  --paper: #fff;
+  --ink: #11141a;
+  --muted: #4b5563;
+  --gold: #9d3f21;
+  --sky: #1d4ed8;
+  --coral: #9d3f21;
+  --line: rgb(17 20 26 / 14%);
+  --r: 10px;
+  --shadow: none;
+  --serif: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
 }

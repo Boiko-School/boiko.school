@@ -25,8 +25,8 @@ export const QUIZ_FORMATS = [
 ];
 
 export const CONTACT = {
-  phoneHref: 'tel:+380000000000',
-  phoneLabel: '+380 00 000 00 00',
+  phoneHref: 'tel:+380503435150',
+  phoneLabel: '+38 050 343 51 50',
   telegramUrl: 'https://t.me/your_username',
   viberUrl: 'viber://chat?number=%2B380000000000',
   instagramUrl: 'https://instagram.com/',

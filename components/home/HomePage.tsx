@@ -23,7 +23,7 @@ export default function HomePage() {
       <Header />
       <main id="top">
         <Hero />
-        <Trust />
+        {/*<Trust />
         <Advantages />
         <Cambridge />
         <FormatDay />
@@ -33,7 +33,7 @@ export default function HomePage() {
         <Team />
         <Interview />
         <Faq />
-        <Contact />
+        <Contact />*/}
       </main>
       <Footer />
       <MobileBar />

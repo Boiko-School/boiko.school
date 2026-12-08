@@ -62,15 +62,6 @@
     color: inherit;
   }
 
-  h1,
-  h2,
-  h3 {
-    margin: 0 0 0.55em;
-    color: var(--color-white);
-    letter-spacing: -0.025em;
-    line-height: 1.12;
-  }
-
   h1 {
     font-size: clamp(34px, 5vw, 56px);
     font-weight: 600;

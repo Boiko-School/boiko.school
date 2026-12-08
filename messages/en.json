@@ -63,16 +63,18 @@
     "english": "English every day"
   },
   "Advantages": {
-    "eyebrow": "Why Boiko School",
-    "title": "Why parents choose Boiko School",
-    "intro": "Six important reasons families choose our school.",
+    "eyebrow": "Advantages",
+    "title": "Learning that helps every child thrive",
+    "intro": "Strong language and math programs, modern ways to learn, and expert support help every child grow with confidence.",
     "items": [
-      ["Cambridge and daily English", "English is part of everyday learning, while Cambridge International adds an international academic program."],
-      ["Grades 1 through 11", "A continuous learning path in a familiar environment, from primary school through graduation."],
-      ["A strong academic foundation", "In-depth subject study, classroom experiments and hands-on practice beyond textbooks."],
-      ["Attention to every child", "A homeroom teacher and tutor help each child settle in and progress at their own pace."],
-      ["A range of clubs", "Sports, creative activities, technology and other extracurricular options complement learning."],
-      ["187 teachers on the team", "A large team of educators and specialists supports students at every stage of learning."]
+      ["Foreign languages", "In-depth English from first grade through Cambridge ESOL, alongside German, French, and an enriched Ukrainian program."],
+      ["A strong community", "Many parents are entrepreneurs, senior managers, and business leaders. Children grow among ambitious families and learn to collaborate and lead."],
+      ["Interactive learning", "Tablet-based online lessons are balanced with book reading and presented through play."],
+      ["Digital student diary", "Students complete assignments on an online platform, where teachers review them. Parents don’t need to check homework."],
+      ["Child psychologist", "A child psychologist supports each student, helping make the transition to school comfortable."],
+      ["Advanced mathematics", "Up to 10 hours of mathematics each week, with some lessons taught in English."],
+      ["Learning materials included", "From first grade, students receive all learning materials, including books, workbooks, and learning apps."],
+      ["A confident start", "Before classes begin, each child gets extra time to adjust and feel ready to join the group."]
     ]
   },
   "Cambridge": {
@@ -99,10 +101,12 @@
     "school": "Boiko School", "city": "Kharkiv", "navLabel": "Main navigation", "interview": "Interview",
     "links": ["Benefits", "Cambridge", "A school day", "Safety", "Gallery", "Reviews", "Contacts"]
   },
-  "Photos": { "ariaLabel": "School gallery", "items": ["Classrooms", "Laboratories", "Dining hall", "School yard"] },
+  "Photos": { "ariaLabel": "School gallery", "eyebrow": "Gallery", "title": "See where your child spends the day", "intro": "Classrooms, labs, dining hall and school yard — real photos of our school, without stock-photo smiles.", "items": ["Classroom activity", "School yard", "Robotics club", "Woodworking class", "Library", "Sports class"] },
   "Trust": {
     "eyebrow": "School in numbers", "title": "Facts you can verify",
-    "items": ["years of school operation", "graduates in 67 countries", "passed ZNO and TOEFL/IELTS", "teachers"]
+    "intro": "No “best school in the city” claims. Just facts the school can support with documents and its graduates.",
+    "items": ["years in Kharkiv", "graduates", "passed ZNO and TOEFL/IELTS", "teachers"],
+    "descriptions": ["The school has operated since 1995.", "Work in 67 countries around the world.", "Results achieved by school graduates.", "A psychologist in every class, tutors, and a speech therapist."]
   },
   "MobileBar": { "call": "Call", "telegram": "Message on Telegram" },
   "Footer": { "name": "Boiko School, Kharkiv", "placeholder": "[add company details and privacy policy link]" },

@@ -23,12 +23,12 @@ export default function HomePage() {
       <Header />
       <main id="top">
         <Hero />
-        {/*<Trust />
+        <Trust />
         <Advantages />
-        <Cambridge />
+          <Photos />
+          {/*<Cambridge />
         <FormatDay />
-        <Safety />
-        <Photos />
+           <Safety />
         <Reviews />
         <Team />
         <Interview />

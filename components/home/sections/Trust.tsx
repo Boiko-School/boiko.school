@@ -1,24 +1,31 @@
 import { Section } from '@/components/ui/Section';
 import { getTranslations } from 'next-intl/server';
 
+const values = ['31', '1 679', '99,8%', '187'];
+
 export default async function Trust() {
   const t = await getTranslations('Trust');
   const labels = t.raw('items') as string[];
+  const descriptions = t.raw('descriptions') as string[];
+
   return (
-    <>
-<Section id="trust">
-  <div className="wrap mx-auto w-[min(1140px,calc(100%-32px))]">
-    <div className="sec-head mb-[34px] max-w-[760px]">
-      <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-burgundy before:bg-gold before:h-0.5 before:w-[34px] before:content-['']">{t('eyebrow')}</span>
-      <h2>{t('title')}</h2>
-    </div>
-    <div className="nums grid grid-cols-5 gap-4 max-[1000px]:grid-cols-3 max-[650px]:grid-cols-2">
-      {['31', '1 679', '99,8%', '187'].map((value, index) => <div className="num rounded-card border border-line border-b-4 border-b-gold bg-paper px-[22px] py-[26px]" key={value}><b className="mb-2 block font-serif font-medium leading-none text-graphite text-[clamp(38px,4.4vw,52px)]">{value}</b><span className="text-[15px] text-muted">{labels[index]}</span></div>)}
-    </div>
-  </div>
-</Section>
-
-
-    </>
+    <Section id="trust" className="bg-primary text-graphite">
+      <div className="wrap mx-auto w-full ">
+        <div className="mb-[clamp(48px,6vw,78px)] max-w-150">
+          <span className="mb-4 block text-[12.5px] font-extrabold uppercase tracking-[.16em]">{t('eyebrow')}</span>
+          <h2 className="mb-5 max-w-142.5 text-[clamp(38px,5vw,56px)] font-bold leading-[1.08] tracking-[-.035em]">{t('title')}</h2>
+          <p className="m-0 max-w-140 text-[17px] leading-relaxed">{t('intro')}</p>
+        </div>
+        <div className="grid grid-cols-4 max-[850px]:grid-cols-2 max-[520px]:grid-cols-1">
+          {values.map((value, index) => (
+            <div className="border-l border-graphite/20 px-8 py-1 first:pl-8 max-[520px]:px-5 max-[520px]:py-4" key={value}>
+              <b className="mb-3 block text-[clamp(42px,4.2vw,52px)] font-bold leading-none tracking-[-.04em]">{value}</b>
+              <h3 className="mb-2 text-[21px] font-bold leading-tight">{labels[index]}</h3>
+              <p className="m-0 text-[16px] leading-relaxed">{descriptions[index]}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Section>
   );
 }

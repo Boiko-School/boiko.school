@@ -6,7 +6,7 @@ import { getTranslations } from 'next-intl/server';
 export default async function Hero() {
   const t = await getTranslations('Hero');
   return (
-    <Section spacing="custom" className="relative isolate px-(--page-padding) pb-[clamp(48px,6vw,72px)]">
+    <Section spacing="custom" className="relative isolate px-(--page-padding) pb-[clamp(48px,6vw,72px)] text-white">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-cover bg-center"
@@ -20,7 +20,7 @@ export default async function Hero() {
             {t('eyebrow')}
           </span>
           <h1>{t('title')}</h1>
-          <p className="lead max-w-[62ch] text-[clamp(17px,1.8vw,20px)] text-white">
+          <p className="lead max-w-[62ch] text-[clamp(17px,1.8vw,20px)] ">
             {t('intro')}
           </p>
           <div className="hero-cta my-7 flex flex-wrap gap-3.5">

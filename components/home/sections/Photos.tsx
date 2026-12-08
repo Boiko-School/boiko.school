@@ -1,19 +1,37 @@
 import { Section } from '@/components/ui/Section';
 import { getTranslations } from 'next-intl/server';
+import { GalleryGrid } from './GalleryGrid';
+
+const columns = [
+  [
+    { src: '/img/gallery/classroom.png', ratio: 'aspect-[3/4]', label: 0 },
+    { src: '/img/gallery/library.png', ratio: 'aspect-square', label: 4 },
+  ],
+  [
+    { src: '/img/gallery/courtyard.png', ratio: 'aspect-[3/2]', label: 1 },
+    { src: '/img/gallery/robotics.png', ratio: 'aspect-square', label: 2 },
+  ],
+  [
+    { src: '/img/gallery/workshop.png', ratio: 'aspect-[3/4]', label: 3 },
+    { src: '/img/gallery/sports.png', ratio: 'aspect-[3/2]', label: 5 },
+  ],
+];
 
 export default async function Photos() {
   const t = await getTranslations('Photos');
   const labels = t.raw('items') as string[];
+  const photos = columns.map((column) => column.map((photo) => ({ ...photo, label: labels[photo.label] ?? '' })));
+
   return (
-    <>
-<Section spacing="topless" className="pt-0" id="gallery" aria-label={t('ariaLabel')}>
-  <div className="wrap pgrid grid gap-3.5 [grid-template-columns:1.4fr_1fr_1fr] [grid-template-rows:230px_230px] max-[820px]:grid-cols-2 max-[820px]:[grid-template-rows:200px_160px_160px] mx-auto w-[min(1140px,calc(100%-32px))]">
-    {/* Replace these labeled frames with approved school photos. */}
-    {labels.map((label) => <div className="photo relative flex items-end overflow-hidden rounded-card border-[1.5px] border-dashed p-3.5 [border-color:rgb(37_38_41_/_30%)] [background:linear-gradient(135deg,_rgb(37_38_41_/_7%),_rgb(122_31_43_/_6%)),_var(--color-paper)] first:row-span-2 max-[820px]:first:col-span-full max-[820px]:first:row-auto" key={label}><span className="rounded-lg px-2.5 py-1.5 text-[13px] font-bold text-graphite bg-[rgba(255,253,248,.92)]">{label}</span></div>)}
-  </div>
-</Section>
-
-
-    </>
+    <Section spacing="custom" id="gallery" aria-label={t('ariaLabel')} className="bg-graphite px-(--page-padding) py-6">
+      <div className="mx-auto w-full max-w-[1240px]">
+        <div className="mb-8 max-w-[760px] text-white">
+          <span className="mb-4 block text-[16px] font-bold uppercase tracking-wide text-yellow">{t('eyebrow')}</span>
+          <h2 className="mb-5 text-[clamp(36px,6vw,56px)] font-semibold leading-[1.1] tracking-[-.035em]">{t('title')}</h2>
+          <p className="m-0 max-w-[650px] text-[16px] leading-relaxed text-white/90">{t('intro')}</p>
+        </div>
+        <GalleryGrid columns={photos} />
+      </div>
+    </Section>
   );
 }

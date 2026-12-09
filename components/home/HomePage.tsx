@@ -21,18 +21,18 @@ export default function HomePage() {
   return (
     <>
       <Header />
-      <main id="top">
+      <main style={{ marginTop: 'var(--site-header-height)' }}>
         <Hero />
         <Trust />
         <Advantages />
           <Photos />
-          {/*<Cambridge />
-        <FormatDay />
-           <Safety />
+          <Cambridge />
+          <Safety />
+          <FormatDay />
         <Reviews />
         <Team />
         <Interview />
-        <Faq />*/}
+        <Faq />
         <Contact />
       </main>
       <Footer />

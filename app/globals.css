@@ -35,7 +35,7 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 76px;
+    scroll-padding-top: var(--site-header-height);
   }
 
   body {
@@ -102,6 +102,7 @@
 
 /* Cobalt Merit theme */
 :root {
+  --site-header-height: 68px;
   --page-padding: 2.5rem;
   --button-radius: 8px;
   --graphite: #252629;

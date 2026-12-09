@@ -79,10 +79,11 @@
   },
   "Cambridge": {
     "eyebrow": "Cambridge International",
-    "title": "English, mathematics and science taught in one language",
+    "title": "Kharkiv’s only Cambridge International School",
     "intro": "The Cambridge International program goes beyond English: children study mathematics and science in English. It provides a steady academic foundation for university applications in Ukraine and abroad.",
     "detail": "The program builds subject knowledge and academic English—skills that matter when applying to universities in Ukraine and abroad.",
     "apply": "Discuss enrollment",
+    "imageAlt": "Women and men celebrating together at a university graduation ceremony",
     "items": [
       ["English language", "Daily classes, clear levels and visible progress. Students take a placement test before starting."],
       ["Mathematics in English", "In-depth study for up to 10 hours a week, including lessons in English."],
@@ -124,14 +125,7 @@
   "Reviews": {
     "eyebrow": "Reviews", "title": "What parents say",
     "intro": "We publish genuine reviews only, and only with the authors’ permission.",
-    "items": [
-      ["[add a written review: what changed for the child and what the family liked]", "[Name], parent of a grade [N] student", "School / Lyceum"],
-      ["[add a review of English or the Cambridge International program]", "[Name], parent of a grade [N] student", "English"],
-      ["[add a review of kindergarten or music school]", "[Name], parent", "Kindergarten"]
-    ],
-    "video": "[add a video review]", "seconds": "30–60 seconds, with parent consent",
-    "graduateVideo": "[add a graduate video review]", "graduateCaption": "about university applications and the international program",
-    "all": "All reviews", "rating": "[add Google Maps rating and review count]", "read": "Read on Google Maps →"
+    "slideLabel": "Review {index} of {total}", "previous": "Previous review", "next": "Next review", "close": "Close review", "dialogLabel": "Open review full size"
   },
   "DirectionOptions": {
     "items": ["Kindergarten", "School / Lyceum", "Online school", "English", "Music school"]

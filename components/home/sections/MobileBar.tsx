@@ -8,7 +8,7 @@ export default async function MobileBar() {
     <>
 <div className="mbar fixed bottom-0 left-0 right-0 z-[60] hidden gap-2.5 bg-graphite-dark px-3 pt-2.5 pb-[calc(10px+env(safe-area-inset-bottom))] max-[760px]:flex">
   <Button href={CONTACT.phoneHref} className="min-h-12 flex-1 px-2.5 text-[15px]" data-track="click_phone">{t('call')}</Button>
-  <Button href={CONTACT.telegramUrl} variant="graphite" className="min-h-12 flex-1 px-2.5 text-[15px] shadow-[inset_0_0_0_2px_rgba(255,255,255,.35)]" target="_blank" rel="noopener" data-track="click_telegram">{t('telegram')}</Button>
+  <Button href="#apply" variant="graphite" className="min-h-12 flex-1 px-2.5 text-[15px] shadow-[inset_0_0_0_1px_rgba(255,255,255,.35)]">{t('apply')}</Button>
 </div>
 
     </>

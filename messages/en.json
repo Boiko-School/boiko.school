@@ -65,16 +65,14 @@
   "Advantages": {
     "eyebrow": "Advantages",
     "title": "Learning that helps every child thrive",
-    "intro": "Strong language and math programs, modern ways to learn, and expert support help every child grow with confidence.",
+    "intro": "Everything a child needs to grow with confidence.",
     "items": [
-      ["Foreign languages", "In-depth English from first grade through Cambridge ESOL, alongside German, French, and an enriched Ukrainian program."],
-      ["A strong community", "Many parents are entrepreneurs, senior managers, and business leaders. Children grow among ambitious families and learn to collaborate and lead."],
-      ["Interactive learning", "Tablet-based online lessons are balanced with book reading and presented through play."],
-      ["Digital student diary", "Students complete assignments on an online platform, where teachers review them. Parents don’t need to check homework."],
-      ["Child psychologist", "A child psychologist supports each student, helping make the transition to school comfortable."],
-      ["Advanced mathematics", "Up to 10 hours of mathematics each week, with some lessons taught in English."],
-      ["Learning materials included", "From first grade, students receive all learning materials, including books, workbooks, and learning apps."],
-      ["A confident start", "Before classes begin, each child gets extra time to adjust and feel ready to join the group."]
+      ["Advanced English", "Cambridge ESOL from grade 1, plus German and French"],
+      ["Advanced mathematics", "Up to 10 hours a week, with some lessons in English"],
+      ["A strong community", "Children grow among entrepreneurial and inspiring families"],
+      ["Interactive learning", "Tablets, books, and learning through play"],
+      ["Everything included", "Books, workbooks, apps, and an e-diary parents don’t have to check"],
+      ["Psychology and settling in", "Individual support and preparation before classes begin"]
     ]
   },
   "Cambridge": {
@@ -83,7 +81,7 @@
     "intro": "The Cambridge International program goes beyond English: children study mathematics and science in English. It provides a steady academic foundation for university applications in Ukraine and abroad.",
     "detail": "The program builds subject knowledge and academic English—skills that matter when applying to universities in Ukraine and abroad.",
     "apply": "Discuss enrollment",
-    "imageAlt": "Women and men celebrating together at a university graduation ceremony",
+    "imageAlt": "A woman and man in red graduation gowns taking a selfie with their diplomas",
     "items": [
       ["English language", "Daily classes, clear levels and visible progress. Students take a placement test before starting."],
       ["Mathematics in English", "In-depth study for up to 10 hours a week, including lessons in English."],
@@ -109,7 +107,7 @@
     "items": ["years in Kharkiv", "graduates", "passed ZNO and TOEFL/IELTS", "teachers"],
     "descriptions": ["The school has operated since 1995.", "Work in 67 countries around the world.", "Results achieved by school graduates.", "A psychologist in every class, tutors, and a speech therapist."]
   },
-  "MobileBar": { "call": "Call", "telegram": "Message on Telegram" },
+  "MobileBar": { "call": "Call", "apply": "Request a visit" },
   "Footer": { "name": "Boiko School, Kharkiv", "placeholder": "[add company details and privacy policy link]" },
   "Contact": {
     "eyebrow": "Contacts", "title": "Take the first step toward an interview",

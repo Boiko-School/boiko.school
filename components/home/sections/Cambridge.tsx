@@ -2,14 +2,14 @@ import { Section } from '@/components/ui/Section';
 import { Button } from '@/components/ui/Button';
 import { getTranslations } from 'next-intl/server';
 
-const graduatesPhoto = '/img/cambridge-graduates-group.jpg';
+const graduatesPhoto = '/img/cambridge-graduates-red.jpg';
 
 export default async function Cambridge() {
   const t = await getTranslations('Cambridge');
   const items = t.raw('items') as [string, string][];
 
   return (
-    <Section className="relative overflow-hidden bg-graphite text-white before:pointer-events-none before:absolute before:inset-0 before:bg-[repeating-linear-gradient(135deg,rgba(255,255,255,.025)_0_2px,transparent_2px_22px)] before:content-['']" id="english">
+    <Section className="relative overflow-hidden bg-graphite text-white" id="english">
       <div className="relative mx-auto grid w-[min(1240px,calc(100%-32px))] items-center gap-10 [grid-template-columns:1fr_1fr] max-[860px]:grid-cols-1 max-[860px]:gap-8">
         <div>
           <span className="mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-[#f3d58a] before:h-0.5 before:w-[34px] before:bg-[#f3d58a] before:content-['']">{t('eyebrow')}</span>
@@ -40,7 +40,7 @@ export default async function Cambridge() {
             className="absolute inset-0 h-full w-full object-cover"
           />
           <figcaption className="absolute bottom-3 right-3 rounded bg-black/55 px-2.5 py-1 text-[11px] text-white/90">
-            <a href="https://unsplash.com/photos/students-in-graduation-caps-and-gowns-STw47GkJivE" target="_blank" rel="noreferrer" className="underline decoration-white/50 underline-offset-2">Photo: Olek Buzunov / Unsplash</a>
+            <a href="https://unsplash.com/photos/graduates-in-red-gowns-taking-a-selfie-with-diplomas-kGuEI--WS0w" target="_blank" rel="noreferrer" className="underline decoration-white/50 underline-offset-2">Photo: Vitaly Gariev / Unsplash</a>
           </figcaption>
         </figure>
       </div>

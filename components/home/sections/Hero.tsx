@@ -6,16 +6,16 @@ import { getTranslations } from 'next-intl/server';
 export default async function Hero() {
   const t = await getTranslations('Hero');
   return (
-    <Section spacing="custom" className="relative isolate px-(--page-padding) pt-[clamp(60px,7vw,80px)] pb-26 text-white">
+    <Section spacing="custom" className="relative isolate flex min-h-[min(760px,calc(100svh_-_var(--site-header-height)))] items-center px-(--page-padding) py-20 text-white">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-cover bg-center"
+        className="pointer-events-none absolute inset-0 bg-cover bg-[center_42%]"
         style={{
           backgroundImage: `linear-gradient(90deg, rgba(37, 38, 41, .65) 0%, rgba(37, 38, 41, .54) 48%, rgba(37, 38, 41, .31) 100%), url("${HERO_BACKGROUND_IMAGE}")`,
         }}
       />
-      <div className="relative z-10 mr-auto lg:max-w-[50%]">
-        <div>
+      <div className="relative z-10 mx-auto w-full max-w-[1180px]">
+        <div className="max-w-[620px]">
           <span className="eyebrow mb-4 flex items-center gap-3 font-extrabold uppercase tracking-[.16em] text-yellow ">
             {t('eyebrow')}
           </span>

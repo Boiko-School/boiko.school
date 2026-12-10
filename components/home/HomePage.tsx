@@ -24,11 +24,11 @@ export default function HomePage() {
       <main style={{ marginTop: 'var(--site-header-height)' }}>
         <Hero />
         <Trust />
+        <Cambridge />
+        <Safety />
         <Advantages />
-          <Photos />
-          <Cambridge />
-          <Safety />
-          <FormatDay />
+        <Photos />
+        <FormatDay />
         <Reviews />
         <Team />
         <Interview />

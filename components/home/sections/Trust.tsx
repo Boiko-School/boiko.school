@@ -11,9 +11,9 @@ export default async function Trust() {
   return (
     <Section id="trust" className="bg-primary text-graphite">
       <div className="wrap mx-auto w-full ">
-        <div className="mb-[clamp(48px,6vw,78px)] max-w-150">
+        <div className="mb-8 max-w-150">
           <span className="mb-4 block text-[12.5px] font-extrabold uppercase tracking-[.16em]">{t('eyebrow')}</span>
-          <h2 className="mb-5 max-w-142.5 text-[clamp(38px,5vw,56px)] font-bold leading-[1.08] tracking-[-.035em]">{t('title')}</h2>
+          <h2 className="mb-5 font-bold leading-[1.08] tracking-[-.035em]">{t('title')}</h2>
           <p className="m-0 max-w-140 text-[17px] leading-relaxed">{t('intro')}</p>
         </div>
         <div className="grid grid-cols-4 max-[850px]:grid-cols-2 max-[520px]:grid-cols-1">

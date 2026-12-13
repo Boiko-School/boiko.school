@@ -27,7 +27,7 @@ export default async function Photos() {
       <div className="mx-auto w-full max-w-[1240px]">
         <div className="mb-8 max-w-[760px] text-white">
           <span className="mb-4 block text-[16px] font-bold uppercase tracking-wide text-yellow">{t('eyebrow')}</span>
-          <h2 className="mb-5 text-[clamp(36px,6vw,56px)] font-semibold leading-[1.1] tracking-[-.035em]">{t('title')}</h2>
+          <h2 className="mb-5 font-semibold leading-[1.1] tracking-[-.035em]">{t('title')}</h2>
           <p className="m-0 max-w-[650px] text-[16px] leading-relaxed text-white/90">{t('intro')}</p>
         </div>
         <GalleryGrid columns={photos} />

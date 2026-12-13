@@ -2,7 +2,7 @@ import { Section } from '@/components/ui/Section';
 import { Button } from '@/components/ui/Button';
 import { getTranslations } from 'next-intl/server';
 
-const graduatesPhoto = '/img/cambridge-graduates-red.jpg';
+const cambridgePhoto = '/img/cambridge-college.jpg';
 
 export default async function Cambridge() {
   const t = await getTranslations('Cambridge');
@@ -34,13 +34,13 @@ export default async function Cambridge() {
 
         <figure className="relative m-0 min-h-[520px] overflow-hidden rounded-card bg-graphite/30 max-[860px]:min-h-0 max-[860px]:aspect-[4/3]">
           <img
-            src={graduatesPhoto}
+            src={cambridgePhoto}
             alt={t('imageAlt')}
             loading="lazy"
             className="absolute inset-0 h-full w-full object-cover"
           />
           <figcaption className="absolute bottom-3 right-3 rounded bg-black/55 px-2.5 py-1 text-[11px] text-white/90">
-            <a href="https://unsplash.com/photos/graduates-in-red-gowns-taking-a-selfie-with-diplomas-kGuEI--WS0w" target="_blank" rel="noreferrer" className="underline decoration-white/50 underline-offset-2">Photo: Vitaly Gariev / Unsplash</a>
+            <a href="https://www.pexels.com/photo/historic-cambridge-architecture-with-st-john-s-college-40007194/" target="_blank" rel="noreferrer" className="underline decoration-white/50 underline-offset-2">Photo: Pexels</a>
           </figcaption>
         </figure>
       </div>

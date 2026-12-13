@@ -22,7 +22,7 @@ export default async function Advantages() {
       <div className="wrap w-full">
         <div className="mb-6">
           <span className="mb-4 block text-[12.5px] font-extrabold uppercase tracking-[.16em] text-graphite/75">{t('eyebrow')}</span>
-          <h2 className="mb-3 text-[clamp(40px,4vw,48px)] font-bold leading-tight tracking-[-.03em] text-graphite">{t('title')}</h2>
+          <h2 className="mb-3 font-bold leading-tight tracking-[-.03em] text-graphite">{t('title')}</h2>
           <p className="m-0 max-w-[62ch] text-[16px] leading-relaxed text-graphite/75">{t('intro')}</p>
         </div>
         <div className="grid grid-cols-3 gap-x-10 gap-y-8 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:gap-y-6">

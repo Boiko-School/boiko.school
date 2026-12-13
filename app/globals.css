@@ -73,7 +73,7 @@
 
   h2 {
     margin: 0 0 1rem;
-    font-size: clamp(27px, 3.3vw, 38px);
+    font-size: 52px;
     font-weight: 600;
     line-height: 1.12;
     letter-spacing: -.03em;

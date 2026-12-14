@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import {
   Advantages,
   Cambridge,
@@ -14,6 +13,7 @@ import {
   Reviews,
   Safety,
   Team,
+  Teachers,
   Trust,
 } from '@/components/home/sections';
 
@@ -26,18 +26,18 @@ export default function HomePage() {
         <Trust />
         <Cambridge />
         <Safety />
-        <Advantages />
         <Photos />
         <FormatDay />
         <Reviews />
         <Team />
+        <Advantages />
+        <Teachers />
         <Interview />
         <Faq />
         <Contact />
       </main>
       <Footer />
       <MobileBar />
-      <Script src="/site.js" strategy="afterInteractive" />
     </>
   );
 }

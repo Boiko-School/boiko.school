@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: 'Авторська школа Бойко — від садочка до випуску | Харків',
   description:
     'Садок, школа, онлайн-школа, програма Cambridge International та музична школа в одному місці. Запишіться на екскурсію або пробне заняття.',
+  icons: { icon: '/favicon.png' },
 };
 
 export default function DefaultRootLayout({ children }: Readonly<{ children: ReactNode }>) {

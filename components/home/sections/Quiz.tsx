@@ -13,7 +13,7 @@ export default function Quiz() {
       <h2>Підберемо програму за 4 кроки</h2>
       <p className="lead max-w-[62ch] text-[clamp(17px,1.8vw,20px)] text-muted">Дайте кілька відповідей, і менеджер зв'яжеться з готовою рекомендацією, а не з довгою анкетою.</p>
     </div>
-    <Card tone="cream" className="quiz min-h-[380px] p-[26px]" id="quizBox">
+    <Card tone="graphite" className="quiz min-h-[380px] p-[26px]" id="quizBox">
       <div className="prog mb-5 h-2 overflow-hidden rounded-lg border border-line bg-paper"><i className="block h-full w-1/4 bg-burgundy transition-[width]" id="qprog"></i></div>
 
       <div className="qstep hidden [&.on]:block" data-step="1">

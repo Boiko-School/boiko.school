@@ -1,13 +1,13 @@
 import type { HTMLAttributes } from 'react';
 
 type CardProps = HTMLAttributes<HTMLDivElement> & {
-  tone?: 'paper' | 'cream';
+  tone?: 'paper' | 'graphite';
 };
 
 export function Card({ tone = 'paper', className = '', ...props }: CardProps) {
-  const toneClasses = tone === 'cream'
-    ? 'bg-cream text-ink border-graphite/10'
-    : 'bg-paper text-ink border-graphite/10';
+  const toneClasses = tone === 'graphite'
+    ? 'bg-graphite-lt text-white border-graphite/10'
+    : 'bg-graphite-lt text-white border-graphite/10';
 
   return (
     <div

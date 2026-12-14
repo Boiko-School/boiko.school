@@ -10,7 +10,7 @@ export default async function FormatDay() {
         <div className="sec-head mb-[34px] max-w-[760px]">
           <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-graphite before:bg-graphite before:h-0.5 before:w-[34px] before:content-['']">{t('eyebrow')}</span>
           <h2>{t('title')}</h2>
-          <p className="lead max-w-[62ch] text-[clamp(17px,1.8vw,20px)] text-muted">{t('intro')}</p>
+          <p className="lead max-w-[62ch] text-[clamp(17px,1.8vw,20px)] ">{t('intro')}</p>
         </div>
         <div className="day-grid grid grid-cols-4 gap-4 max-[900px]:grid-cols-2 max-[560px]:grid-cols-1">
           {moments.map(([title, text], index) => (

@@ -8,7 +8,7 @@ function PhoneIcon() {
   const paths = {
     phone: <path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 3a14 14 0 0 1-7-7l3-2-3-6Z" />,
   };
-  return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="inline-block h-5 w-5 shrink-0 text-burgundy">{paths.phone}</svg>;
+  return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="inline-block h-5 w-5 shrink-0 text-yellow">{paths.phone}</svg>;
 }
 
 export default async function Contact() {
@@ -17,18 +17,18 @@ export default async function Contact() {
     <>
       <Section className="border-t border-line bg-graphite px-(--page-padding) text-white" id="contacts">
         <div className="wrap mx-auto">
-          <Card tone="cream" className="flex flex-col overflow-hidden md:flex-row">
+          <Card tone="graphite" className="flex flex-col overflow-hidden md:flex-row">
             <form className="lead-form min-w-0 flex-1 p-6 md:p-10" id="apply" noValidate>
               <div className="form-body">
                 <span className="eyebrow mb-4 flex  items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-yellow">{t('eyebrow')}</span>
                 <h2>{t('title')}</h2>
-                <p className="mb-5 flex items-center gap-2"><PhoneIcon /><a href={CONTACT.phoneHref} data-track="click_phone" className="font-extrabold text-graphite no-underline hover:underline">{CONTACT.phoneLabel}</a><span className="sr-only">{t('phone')}</span></p>
+                <p className="mb-5 flex items-center gap-2"><PhoneIcon /><a href={CONTACT.phoneHref} data-track="click_phone" className="font-extrabold  no-underline hover:underline">{CONTACT.phoneLabel}</a><span className="sr-only">{t('phone')}</span></p>
                 <p className="mb-4.5 ">{t('formIntro')}</p>
                 <div className="field mb-3">
                   <label className="l mb-1.5 block text-sm font-bold" htmlFor="p2">
                     {t('phoneLabel')}
                   </label>
-                  <input id="p2" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder={PHONE_PLACEHOLDER} className="mask min-h-[50px] w-full rounded-[10px] border-[1.5px] border-line bg-white px-3.5 text-base font-semibold  focus:border-graphite focus:outline-none focus:shadow-[0_0_0_3px_rgba(37,38,41,.14)]" />
+                  <input id="p2" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder={PHONE_PLACEHOLDER} className="text-graphite min-h-12.5 w-full rounded-[10px] border-[1.5px] border-line bg-white   px-3.5 text-base font-semibold  focus:border-graphite focus:outline-none focus:shadow-[0_0_0_3px_rgba(37,38,41,.14)]" />
                 </div>
                 <Button type="submit" size="large" className="w-full">{t('submit')}</Button>
               </div>

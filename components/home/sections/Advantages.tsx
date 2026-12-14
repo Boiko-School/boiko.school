@@ -18,22 +18,22 @@ export default async function Advantages() {
   const items = t.raw('items') as [string, string][];
 
   return (
-    <Section className="border-y border-graphite/10 bg-yellow px-(--page-padding) text-graphite" id="advantages">
+    <Section className="border-y border-white/10 bg-graphite px-(--page-padding) text-white" id="advantages">
       <div className="wrap w-full">
         <div className="mb-6">
-          <span className="mb-4 block text-[12.5px] font-extrabold uppercase tracking-[.16em] text-graphite/75">{t('eyebrow')}</span>
-          <h2 className="mb-3 font-bold leading-tight tracking-[-.03em] text-graphite">{t('title')}</h2>
-          <p className="m-0 max-w-[62ch] text-[16px] leading-relaxed text-graphite/75">{t('intro')}</p>
+          <span className="mb-4 block text-[12.5px] font-extrabold uppercase tracking-[.16em] text-yellow">{t('eyebrow')}</span>
+          <h2 className="mb-3 font-bold leading-tight tracking-[-.03em] text-white">{t('title')}</h2>
+          <p className="m-0 max-w-[72ch] text-[16px] leading-relaxed text-white/75">{t('intro')}</p>
         </div>
-        <div className="grid grid-cols-3 gap-x-10 gap-y-8 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:gap-y-6">
+        <div className="grid grid-cols-3 gap-x-8 gap-y-6 max-[900px]:grid-cols-2 max-[600px]:grid-cols-1 max-[600px]:gap-y-5">
           {items.map(([title, text], index) => (
             <article className="grid min-w-0 grid-cols-[48px_minmax(0,1fr)] items-start gap-4" key={title}>
-              <div className="grid h-12 w-12 place-items-center rounded-xl bg-graphite/10 text-burgundy">
+              <div className="grid h-12 w-12 place-items-center rounded-xl bg-white/10 text-yellow">
                 <AdvantageIcon index={index} />
               </div>
               <div>
-                <h3 className="mb-1.5 text-[20px] font-semibold leading-tight tracking-tight text-graphite">{title}</h3>
-                <p className="m-0 text-[15px] leading-[1.45] text-graphite/80">{text}</p>
+                <h3 className="mb-1.5 text-[20px] font-semibold leading-tight tracking-tight text-white">{title}</h3>
+                <p className="m-0 text-[15px] leading-[1.45] text-white/75">{text}</p>
               </div>
             </article>
           ))}

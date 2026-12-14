@@ -171,6 +171,16 @@
       "School founder since 1995",
       "Doctor of Education",
       "187 teachers on the team"
+    ],
+    "teachersTitle": "Our teachers",
+    "teachersIntro": "Boiko School has 187 teachers. Meet the leaders of our key departments.",
+    "teacherPhotoAlts": [
+      "Teacher leading a classroom activity",
+      "Teacher helping students with a practical activity",
+      "Robotics teacher with students",
+      "Teacher leading a sports class",
+      "Teacher working with students in the library",
+      "Teacher talking with students in the school yard"
     ]
   },
   "Header": {
@@ -210,13 +220,15 @@
       "years in Kharkiv",
       "graduates",
       "passed ZNO and TOEFL/IELTS",
-      "teachers"
+      "teachers",
+      "place in the region / Ukraine"
     ],
     "descriptions": [
       "The school has operated since 1995.",
       "Work in 67 countries around the world.",
       "Results achieved by school graduates.",
-      "A psychologist in every class, tutors, and a speech therapist."
+      "A psychologist in every class, tutors, and a speech therapist.",
+      ""
     ]
   },
   "MobileBar": {

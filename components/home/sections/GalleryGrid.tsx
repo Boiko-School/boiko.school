@@ -31,7 +31,9 @@ export function GalleryGrid({
     previewIndices.filter((_, index) => index % 3 === column),
   );
   const mobilePreviewColumns = [0, 1].map((column) =>
-    previewIndices.filter((_, index) => index % 2 === column),
+    previewIndices
+      .filter((photoIndex) => photoIndex !== 14)
+      .filter((_, index) => index % 2 === column),
   );
 
   useEffect(() => {

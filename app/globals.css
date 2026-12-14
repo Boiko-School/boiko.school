@@ -157,6 +157,24 @@
   filter: drop-shadow(0 2px 10px rgb(0 0 0 / 18%));
 }
 
+.logo-crown-yellow {
+  background-color: var(--color-yellow);
+  clip-path: inset(0 0 79% 0);
+  mask-image: url('/img/logo.webp');
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+@keyframes story-progress {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+.story-progress-fill {
+  animation: story-progress 5s linear forwards;
+}
+
 .mbar {
   border-top: 1px solid rgb(255 255 255 / 12%);
   background: rgb(37 38 41 / 96%);
@@ -167,9 +185,5 @@
 @media (max-width: 640px) {
   :root {
     --site-header-height: 68px;
-  }
-
-  footer {
-    padding-bottom: calc(7rem + env(safe-area-inset-bottom)) !important;
   }
 }

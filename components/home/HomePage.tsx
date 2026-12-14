@@ -13,6 +13,7 @@ import {
   Photos,
   Reviews,
   Safety,
+  Stories,
   Teachers,
   Trust,
 } from '@/components/home/sections';
@@ -23,6 +24,7 @@ export default function HomePage() {
       <Header />
       <main style={{ marginTop: 'var(--site-header-height)' }}>
         <Hero />
+        <Stories />
         <Trust />
         <Cambridge />
         <Safety />

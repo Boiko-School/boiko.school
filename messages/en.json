@@ -108,6 +108,22 @@
     "cambridge": "Cambridge International",
     "english": "English every day"
   },
+  "Stories": {
+    "ariaLabel": "School highlights",
+    "items": [
+      "English Week",
+      "Math Week",
+      "Boiko Camp",
+      "School Bell",
+      "Reading",
+      "Sports",
+      "Creative Club",
+      "School Life"
+    ],
+    "closeStory": "Close story",
+    "previousStory": "Previous story",
+    "nextStory": "Next story"
+  },
   "Advantages": {
     "eyebrow": "Advantages",
     "title": "Learning that helps every child thrive",
@@ -242,7 +258,7 @@
     "eyebrow": "Contacts",
     "title": "Take the first step toward an interview",
     "address": "Address:",
-    "addressPlaceholder": "[add address, Kharkiv]",
+    "addressValue": "7 Osvityanska Street, Kharkiv",
     "hours": "Hours:",
     "hoursPlaceholder": "[add opening hours]",
     "phone": "Phone:",

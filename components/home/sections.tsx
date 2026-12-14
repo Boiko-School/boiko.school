@@ -1,5 +1,6 @@
 export { default as Header } from '@/components/home/sections/Header';
 export { default as Hero } from '@/components/home/sections/Hero';
+export { default as Stories } from '@/components/home/sections/Stories';
 export { default as Directions } from '@/components/home/sections/Directions';
 export { default as Photos } from '@/components/home/sections/Photos';
 export { default as Advantages } from '@/components/home/sections/Advantages';

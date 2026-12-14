@@ -12,6 +12,15 @@ function PhoneIcon() {
   return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="inline-block h-5 w-5 shrink-0 text-yellow">{paths.phone}</svg>;
 }
 
+function AddressIcon() {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 h-5 w-5 shrink-0 text-yellow">
+      <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </svg>
+  );
+}
+
 export default async function Contact() {
   const t = await getTranslations('Contact');
   return (
@@ -24,6 +33,7 @@ export default async function Contact() {
                 <SectionEyebrow className="text-yellow">{t('eyebrow')}</SectionEyebrow>
                 <h2>{t('title')}</h2>
                 <p className="mb-5 flex items-center gap-2"><PhoneIcon /><a href={CONTACT.phoneHref} data-track="click_phone" className="font-extrabold  no-underline hover:underline">{CONTACT.phoneLabel}</a><span className="sr-only">{t('phone')}</span></p>
+                <p className="mb-5 flex items-start gap-2 text-sm text-white/80"><AddressIcon /><span><span className="font-bold text-white">{t('address')}</span> {t('addressValue')}</span></p>
                 <p className="mb-4.5 ">{t('formIntro')}</p>
                 <div className="field mb-3">
                   <label className="l mb-1.5 block text-sm font-bold" htmlFor="p2">
@@ -35,7 +45,7 @@ export default async function Contact() {
               </div>
             </form>
               <iframe
-                className="min-h-80 w-full flex-1 border-0 md:min-h-[520px]"
+                className="min-h-80 w-full flex-1 border-0 md:min-h-130"
                 src="https://www.google.com/maps?q=%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%81%D1%8C%D0%BA%D0%B0%20%D1%88%D0%BA%D0%BE%D0%BB%D0%B0%20%D0%91%D0%BE%D0%B9%D0%BA%D0%B0%2C%20%D0%B2%D1%83%D0%BB.%20%D0%9E%D1%81%D0%B2%D1%96%D1%82%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%2C%207%2C%20%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2&output=embed"
                 title="Авторська школа Бойка на мапі"
                 loading="lazy"

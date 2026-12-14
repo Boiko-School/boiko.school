@@ -17,7 +17,7 @@ export default function MobileMenu({ links, labels, menuLabel, actionLabel }: Mo
     <div className="relative ml-auto min-[1021px]:hidden">
       <button
         type="button"
-        className="grid h-10 w-10 place-items-center rounded-[var(--button-radius)] text-yellow hover:bg-white/10"
+        className="grid h-10 w-10 place-items-center rounded-(--button-radius) text-yellow hover:bg-white/10"
         aria-label={menuLabel}
         aria-expanded={open}
         aria-controls="mobile-navigation"
@@ -28,7 +28,7 @@ export default function MobileMenu({ links, labels, menuLabel, actionLabel }: Mo
         </svg>
       </button>
       {open ? (
-        <div id="mobile-navigation" className="absolute right-0 top-full mt-3 flex w-72 max-w-[calc(100vw-5rem)] flex-col gap-3 rounded-xl border border-white/10 bg-graphite p-4 text-white shadow-xl">
+        <div id="mobile-navigation" className="fixed inset-x-0 top-[var(--site-header-height)] flex w-full max-w-none flex-col gap-3 rounded-b-xl border border-white/10 bg-graphite p-4 text-white shadow-xl">
           <nav aria-label={menuLabel} className="flex flex-col">
             {links.map((href, index) => (
               <a

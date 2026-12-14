@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/2m360734lljwa.css","style"]
+:HL["/img/logo.webp","image"]
+:HL["/img/bg.webp","image",{"fetchPriority":"high"}]
+:HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap","style"]
+2:[["children",{"s":"__PAGE__","h":128}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"uk","s":[]},"h":48,"c":"$Q2"}]]
+0:{"b":"vVJoA7mUka4K4_dH6XUVt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

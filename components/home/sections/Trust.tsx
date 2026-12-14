@@ -1,4 +1,5 @@
 import { Section } from '@/components/ui/Section';
+import { SectionEyebrow } from '@/components/ui/SectionEyebrow';
 import { getTranslations } from 'next-intl/server';
 
 const values = ['31', '1 679', '99,8%', '187', '1 / 16'];
@@ -12,7 +13,7 @@ export default async function Trust() {
     <Section id="trust" className="bg-primary text-graphite">
       <div className="wrap mx-auto w-full ">
         <div className="mb-8 max-w-150">
-          <span className="mb-4 block text-[12.5px] font-extrabold uppercase tracking-[.16em]">{t('eyebrow')}</span>
+          <SectionEyebrow className="text-graphite">{t('eyebrow')}</SectionEyebrow>
           <h2 className="mb-5 font-bold leading-[1.08] tracking-[-.035em]">{t('title')}</h2>
           <p className="m-0 max-w-140 text-[17px] leading-relaxed">{t('intro')}</p>
         </div>

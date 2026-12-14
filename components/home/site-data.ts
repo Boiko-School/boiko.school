@@ -8,8 +8,7 @@ export const DIRECTIONS = [
 
 export const CHILD_AGES = ['3–6 років', '7–10 років', '11–14 років', '15–17 років'];
 export const PHONE_PLACEHOLDER = '+380 __ ___ __ __';
-export const HERO_BACKGROUND_IMAGE =
-  'https://optim.tildacdn.net/tild3331-3962-4634-b233-366335323065/-/format/webp/1111111_1.jpg.webp';
+export const HERO_BACKGROUND_IMAGE = '/img/bg.webp';
 
 export const QUIZ_GOALS = [
   { value: 'Дитячий садок', label: 'Садок і підготовка до школи' },

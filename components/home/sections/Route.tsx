@@ -1,11 +1,12 @@
 import { Section } from '@/components/ui/Section';
+import { SectionEyebrow } from '@/components/ui/SectionEyebrow';
 export default function Route() {
   return (
     <>
 <Section id="route">
   <div className="wrap mx-auto w-[min(1140px,calc(100%-32px))]">
     <div className="sec-head mb-[34px] max-w-[760px]">
-      <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-burgundy before:bg-gold before:h-0.5 before:w-[34px] before:content-['']">Наш маршрут</span>
+      <SectionEyebrow className="text-burgundy">Наш маршрут</SectionEyebrow>
       <h2>Один автобус, чотири зупинки, одна команда</h2>
       <p className="lead max-w-[62ch] text-[clamp(17px,1.8vw,20px)] text-muted">Дитина проходить увесь шлях в одній школі, а англійська, музика й онлайн-формат підключаються на будь-якій зупинці.</p>
     </div>

@@ -1,4 +1,5 @@
 import { Section } from '@/components/ui/Section';
+import { SectionEyebrow } from '@/components/ui/SectionEyebrow';
 import { getTranslations } from 'next-intl/server';
 
 export default async function FormatDay() {
@@ -8,7 +9,7 @@ export default async function FormatDay() {
     <Section id="day" className="border-y border-graphite/10 bg-yellow text-graphite">
       <div className="wrap mx-auto w-[min(1140px,calc(100%-32px))]">
         <div className="sec-head mb-[34px] max-w-[760px]">
-          <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-graphite before:bg-graphite before:h-0.5 before:w-[34px] before:content-['']">{t('eyebrow')}</span>
+          <SectionEyebrow className="text-graphite">{t('eyebrow')}</SectionEyebrow>
           <h2>{t('title')}</h2>
           <p className="lead max-w-[62ch] text-[clamp(17px,1.8vw,20px)] ">{t('intro')}</p>
         </div>

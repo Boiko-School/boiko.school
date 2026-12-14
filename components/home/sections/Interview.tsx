@@ -1,4 +1,5 @@
 import { Section } from '@/components/ui/Section';
+import { SectionEyebrow } from '@/components/ui/SectionEyebrow';
 import { getTranslations } from 'next-intl/server';
 
 export default async function Interview() {
@@ -8,7 +9,7 @@ export default async function Interview() {
     <Section className="interview-section border-y border-white/10 bg-graphite text-white" id="interview">
       <div className="wrap mx-auto w-[min(1140px,calc(100%-32px))]">
         <div className="sec-head mb-[34px] max-w-[760px]">
-          <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-yellow before:bg-yellow before:h-0.5 before:w-[34px] before:content-['']">{t('eyebrow')}</span>
+          <SectionEyebrow className="text-yellow">{t('eyebrow')}</SectionEyebrow>
           <h2>{t('title')}</h2>
           <p className="lead max-w-[62ch] text-[clamp(17px,1.8vw,20px)] ">{t('intro')}</p>
         </div>

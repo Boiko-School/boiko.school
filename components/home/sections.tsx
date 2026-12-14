@@ -12,7 +12,7 @@ export { default as HowToApply } from '@/components/home/sections/HowToApply';
 export { default as Quiz } from '@/components/home/sections/Quiz';
 export { default as FormatDay } from '@/components/home/sections/FormatDay';
 export { default as Interview } from '@/components/home/sections/Interview';
-export { default as Team } from '@/components/home/sections/Team';
+export { default as Founder } from '@/components/home/sections/Founder';
 export { default as Teachers } from '@/components/home/sections/Teachers';
 export { default as Faq } from '@/components/home/sections/Faq';
 export { default as Contact } from '@/components/home/sections/Contact';

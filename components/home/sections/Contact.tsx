@@ -1,4 +1,5 @@
 import { Section } from '@/components/ui/Section';
+import { SectionEyebrow } from '@/components/ui/SectionEyebrow';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { CONTACT, PHONE_PLACEHOLDER } from '@/components/home/site-data';
@@ -20,7 +21,7 @@ export default async function Contact() {
           <Card tone="graphite" className="flex flex-col overflow-hidden md:flex-row">
             <form className="lead-form min-w-0 flex-1 p-6 md:p-10" id="apply" noValidate>
               <div className="form-body">
-                <span className="eyebrow mb-4 flex  items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-yellow">{t('eyebrow')}</span>
+                <SectionEyebrow className="text-yellow">{t('eyebrow')}</SectionEyebrow>
                 <h2>{t('title')}</h2>
                 <p className="mb-5 flex items-center gap-2"><PhoneIcon /><a href={CONTACT.phoneHref} data-track="click_phone" className="font-extrabold  no-underline hover:underline">{CONTACT.phoneLabel}</a><span className="sr-only">{t('phone')}</span></p>
                 <p className="mb-4.5 ">{t('formIntro')}</p>

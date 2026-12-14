@@ -1,4 +1,5 @@
 import { Section } from '@/components/ui/Section';
+import { SectionEyebrow } from '@/components/ui/SectionEyebrow';
 import { getTranslations } from 'next-intl/server';
 
 export default async function Faq() {
@@ -8,7 +9,7 @@ export default async function Faq() {
     <Section id="faq" className="bg-yellow text-graphite">
       <div className="wrap mx-auto w-[min(1140px,calc(100%-32px))]">
         <div className="sec-head mb-[34px] max-w-[760px]">
-          <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-graphite/75 before:bg-graphite before:h-0.5 before:w-[34px] before:content-['']">{t('eyebrow')}</span>
+          <SectionEyebrow className="text-graphite/75">{t('eyebrow')}</SectionEyebrow>
           <h2>{t('title')}</h2>
         </div>
         <div className="faq max-w-[820px]">

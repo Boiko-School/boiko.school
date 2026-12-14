@@ -1,4 +1,5 @@
 import { Section } from '@/components/ui/Section';
+import { SectionEyebrow } from '@/components/ui/SectionEyebrow';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { CHILD_AGES, PHONE_PLACEHOLDER, QUIZ_FORMATS, QUIZ_GOALS } from '@/components/home/site-data';
@@ -9,7 +10,7 @@ export default function Quiz() {
 <Section className="quiz-sec border-y border-line bg-paper" id="quiz">
   <div className="wrap quiz-grid grid items-start gap-12 [grid-template-columns:.8fr_1.2fr] max-[900px]:grid-cols-1 max-[900px]:gap-7 mx-auto w-[min(1140px,calc(100%-32px))]">
     <div>
-      <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-burgundy before:bg-gold before:h-0.5 before:w-[34px] before:content-['']">Підбір програми</span>
+      <SectionEyebrow className="text-burgundy">Підбір програми</SectionEyebrow>
       <h2>Підберемо програму за 4 кроки</h2>
       <p className="lead max-w-[62ch] text-[clamp(17px,1.8vw,20px)] text-muted">Дайте кілька відповідей, і менеджер зв'яжеться з готовою рекомендацією, а не з довгою анкетою.</p>
     </div>

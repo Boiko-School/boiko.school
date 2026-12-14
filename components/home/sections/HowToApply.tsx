@@ -1,11 +1,12 @@
 import { Section } from '@/components/ui/Section';
+import { SectionEyebrow } from '@/components/ui/SectionEyebrow';
 export default function HowToApply() {
   return (
     <>
 <Section id="how">
   <div className="wrap mx-auto w-[min(1140px,calc(100%-32px))]">
     <div className="sec-head mb-[34px] max-w-[760px]">
-      <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-burgundy before:bg-gold before:h-0.5 before:w-[34px] before:content-['']">Як це відбувається</span>
+      <SectionEyebrow className="text-burgundy">Як це відбувається</SectionEyebrow>
       <h2>Три кроки до першого заняття</h2>
     </div>
     <div className="steps grid grid-cols-3 gap-[18px]">

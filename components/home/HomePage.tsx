@@ -4,6 +4,7 @@ import {
   Contact,
   Faq,
   Footer,
+  Founder,
   FormatDay,
   Header,
   Hero,
@@ -12,7 +13,6 @@ import {
   Photos,
   Reviews,
   Safety,
-  Team,
   Teachers,
   Trust,
 } from '@/components/home/sections';
@@ -29,8 +29,8 @@ export default function HomePage() {
         <Photos />
         <FormatDay />
         <Reviews />
-        <Team />
         <Advantages />
+        <Founder />
         <Teachers />
         <Interview />
         <Faq />

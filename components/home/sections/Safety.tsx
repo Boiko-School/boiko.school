@@ -1,4 +1,5 @@
 import { Section } from '@/components/ui/Section';
+import { SectionEyebrow } from '@/components/ui/SectionEyebrow';
 import { getTranslations } from 'next-intl/server';
 
 function SafetyIcon({ index }: { index: number }) {
@@ -17,7 +18,7 @@ export default async function Safety() {
     <Section id="safety" className="safety-section bg-yellow text-graphite">
       <div className="wrap mx-auto w-[min(1140px,calc(100%-32px))]">
         <div className="sec-head mb-[34px] max-w-[760px]">
-          <span className="eyebrow mb-4 flex items-center gap-3 text-[12.5px] font-extrabold uppercase tracking-[.16em] text-graphite before:bg-graphite before:h-0.5 before:w-[34px] before:content-['']">{t('eyebrow')}</span>
+          <SectionEyebrow className="text-graphite">{t('eyebrow')}</SectionEyebrow>
           <h2 className="text-graphite">{t('title')}</h2>
           <p className="m-0 max-w-[62ch] text-[15px] leading-relaxed text-graphite/80">{t('intro')}</p>
         </div>
